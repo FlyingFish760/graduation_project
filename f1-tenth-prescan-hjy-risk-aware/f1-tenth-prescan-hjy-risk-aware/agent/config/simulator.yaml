@@ -1,0 +1,6 @@
+# ---------- Simulator Parameters ----------
+
+Kp : 1.2                # speed proportional term
+Kd : 0.01               # speed derivative term
+time_tick : 1.0         # time tick
+wheel_base : 1.5       # [m] wheel base of vehicle
